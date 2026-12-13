@@ -21,7 +21,7 @@
 
 ---
 
-## English Summary
+## English Version
 
 All original CET-4 / CET-6 exam texts and audio recordings in this repository remain the copyright of the **National Education Examinations Authority (NEEA), Ministry of Education of the People's Republic of China**, and/or the respective original publishers and authors of excerpted materials.
 
