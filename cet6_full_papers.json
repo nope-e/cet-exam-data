@@ -111873,26 +111873,26 @@
               },
               {
                 "number": 47,
-                "question": "What do the revised \"Green Guides\" require businesses to do?",
+                "question": "What does the author say about consumers facing an explosion of green claims?",
                 "options": [
                   {
                     "label": "A",
-                    "text": "Manufacture as many green products as possible."
+                    "text": "They can easily see through the businesses' tricks."
                   },
                   {
                     "label": "B",
-                    "text": "Indicate whether their products are recyclable."
+                    "text": "They have to spend lots of time choosing products."
                   },
                   {
                     "label": "C",
-                    "text": "Specify in what way their products are green."
+                    "text": "They have doubt about current green certification."
                   },
                   {
                     "label": "D",
-                    "text": "Attach green labels to all of their products."
+                    "text": "They are not clear which products are truly green."
                   }
                 ],
-                "answer": "C"
+                "answer": "D"
               },
               {
                 "number": 48,
