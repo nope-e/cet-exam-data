@@ -38818,7 +38818,267 @@
             }
           ]
         },
-        "careful_reading": []
+        "careful_reading": [
+          {
+            "passage_label": "Passage One",
+            "directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+            "intro": "Questions 46 to 50 are based on the following passage.",
+            "paragraphs": [
+              "It's good to be smart. After all, intelligent people earn more money, accumulate more wealth, and even live longer. But there's another side to the story. The brightest people and strongest leaders sometimes make errors others don't, especially in situations that require common sense.",
+              "Travis Bradberry, president at TalentSmart, explained in his post Why Smart People Act So Stupid that \"Rational thinking and intelligence don't tend to go hand in hand. Intelligent people are more prone to silly mistakes because of blind spots in how they use logic. These blind spots exist because smart people tend to be overconfident in their reasoning abilities.\" They are so used to being right and having quick answers that they don't even realise when they're making a mess by answering without thinking things through.",
+              "A lifetime of praise leads smart people to develop too much faith in their intelligence and abilities. They often fail to recognise when they need help, and when they do recognise it, they tend to believe that no one else is capable of providing it.",
+              "\"It's hard for anyone to graciously accept the fact that they're wrong. It's even harder for smart people because they grow so used to being right all the time that it becomes a part of their identity,\" Bradberry wrote. \"For smart people, being wrong can feel like a personal attack, and being right, a necessity.\"",
+              "Smart people also have a hard time accepting feedback. They tend to undervalue the opinions of others, which means they have trouble believing that anyone is qualified to give them useful feedback. Not only does this tendency hinder their growth and performance, it can lead to harmful relationships, both personally and professionally.",
+              "Smart people develop overachieving personalities because things come so easily to them. They simply don't understand how hard some people have to work to accomplish the same things, and because of that, they push people too hard. They set the bar too high, and when people take too long or don't get things quite right, they assume it's due to a lack of effort. So they push even harder."
+            ],
+            "questions": [
+              {
+                "number": 46,
+                "question": "What do we learn from the passage about the brightest people?",
+                "options": [
+                  {
+                    "label": "A",
+                    "text": "They can make silly mistakes in straightforward situations."
+                  },
+                  {
+                    "label": "B",
+                    "text": "They usually turn a blind eye to their own weaknesses."
+                  },
+                  {
+                    "label": "C",
+                    "text": "They are admired by people around them."
+                  },
+                  {
+                    "label": "D",
+                    "text": "They can differ in their personalities."
+                  }
+                ],
+                "answer": "A"
+              },
+              {
+                "number": 47,
+                "question": "What accounts for the existence of intelligent people's logical blind spots?",
+                "options": [
+                  {
+                    "label": "A",
+                    "text": "Their irrational way of thinking."
+                  },
+                  {
+                    "label": "B",
+                    "text": "Too much faith in their ability to think."
+                  },
+                  {
+                    "label": "C",
+                    "text": "Their ignorance of behavioural science."
+                  },
+                  {
+                    "label": "D",
+                    "text": "Too much concern about their work"
+                  }
+                ],
+                "answer": "B"
+              },
+              {
+                "number": 48,
+                "question": "How do smart people react when they are found to be wrong?",
+                "options": [
+                  {
+                    "label": "A",
+                    "text": "They shift the blame to others."
+                  },
+                  {
+                    "label": "B",
+                    "text": "They graciously accept the facts."
+                  },
+                  {
+                    "label": "C",
+                    "text": "They may feel shocked."
+                  },
+                  {
+                    "label": "D",
+                    "text": "They may get offended."
+                  }
+                ],
+                "answer": "D"
+              },
+              {
+                "number": 49,
+                "question": "What may happen to smart people who find it difficult to accept suggestions?",
+                "options": [
+                  {
+                    "label": "A",
+                    "text": "They may suffer in their professional and private life."
+                  },
+                  {
+                    "label": "B",
+                    "text": "They may lose faith in their administrative abilities."
+                  },
+                  {
+                    "label": "C",
+                    "text": "They may commit more errors than ever before."
+                  },
+                  {
+                    "label": "D",
+                    "text": "They may experience a lot of emotional stress."
+                  }
+                ],
+                "answer": "A"
+              },
+              {
+                "number": 50,
+                "question": "What is said about those working with or under overachieving people?",
+                "options": [
+                  {
+                    "label": "A",
+                    "text": "They put a lot of effort into their work."
+                  },
+                  {
+                    "label": "B",
+                    "text": "They set higher goals for themselves."
+                  },
+                  {
+                    "label": "C",
+                    "text": "They are under increasing pressure."
+                  },
+                  {
+                    "label": "D",
+                    "text": "They take less time to get things done."
+                  }
+                ],
+                "answer": "C"
+              }
+            ]
+          },
+          {
+            "passage_label": "Passage Two",
+            "directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+            "intro": "Questions 51 to 55 are based on the following passage.",
+            "paragraphs": [
+              "Of the endless troubles that come with being driven from one's home country, losing educational certificates may seem small. But it isn't. Refugees who settle in other countries often find themselves unable to continue on their previous career path due to a new set of employer standards or skills requirements. To solve this problem, the U.S. State Department is posing a solution: online learning.",
+              "The State Department will announce a partnership with an online education platform called Coursera. The platform will allow refugees worldwide to take thousands of online courses for free. \"Coursera for Refugees\" will be available for any non-profit group that supports refugees in any country, as well as individual refugees. They can apply for fully funded access to Coursera's course catalog, which means they can take all of the platform's classes and obtain professional certificates for free. The platform currently offers professor-led lectures on a broad range of topics, from data science to fashion design.",
+              "As the world migrant crisis intensifies, employment is becoming a global concern. The new program aims to aid refugees by offering \"important skills that will help them in the global economy,\" Evan Ryan, U.S. assistant secretary of state for educational and cultural affairs, said on a press call last week. \"What we don't want to do is not act,\" added Coursera chief operations officer Lila Ibrahim.",
+              "The idea isn't without problems. For one, starting a new career path isn't as simple as watching a few videos and obtaining an online certificate; even those looking to continue previous careers can't simply rely on an online lecture to get them up-to-date on standards, policies, and practices. For another, most of the classes on Coursera are in English, and though there are plans to add translations, language barriers can be a big obstacle. Then there are the questions over the value of massive open online courses (MOOCs) themselves—both for refugees and for average learners.",
+              "But it's still early days and there are signs of hope. In 2015, a joint study found 72% of people taking the MOOCs saw career benefits afterwards."
+            ],
+            "questions": [
+              {
+                "number": 51,
+                "question": "Why is the U.S. State Department launching an online learning program for refugees?",
+                "options": [
+                  {
+                    "label": "A",
+                    "text": "To enable them to settle down in host countries."
+                  },
+                  {
+                    "label": "B",
+                    "text": "To allow them to learn as many job skills as possible."
+                  },
+                  {
+                    "label": "C",
+                    "text": "To offer them a platform to pursue advanced degrees."
+                  },
+                  {
+                    "label": "D",
+                    "text": "To help them to meet new employment standards."
+                  }
+                ],
+                "answer": "D"
+              },
+              {
+                "number": 52,
+                "question": "What do we know about \"Coursera for Refugees\"?",
+                "options": [
+                  {
+                    "label": "A",
+                    "text": "It provides refugees with a wide range of courses free of charge."
+                  },
+                  {
+                    "label": "B",
+                    "text": "It offers free online data services for refugees around the world."
+                  },
+                  {
+                    "label": "C",
+                    "text": "It allows refugees to obtain degrees in various academic fields."
+                  },
+                  {
+                    "label": "D",
+                    "text": "It supplies refugees with a great variety of job opportunities."
+                  }
+                ],
+                "answer": "A"
+              },
+              {
+                "number": 53,
+                "question": "What does the passage say is a consequence of the global migrant crisis?",
+                "options": [
+                  {
+                    "label": "A",
+                    "text": "Instability increases in host countries."
+                  },
+                  {
+                    "label": "B",
+                    "text": "The global economic crisis intensifies."
+                  },
+                  {
+                    "label": "C",
+                    "text": "A lot more refugees die during migration."
+                  },
+                  {
+                    "label": "D",
+                    "text": "Refugees find it more difficult to get a job."
+                  }
+                ],
+                "answer": "D"
+              },
+              {
+                "number": 54,
+                "question": "What does the author say causes refugees' difficulty in taking online courses?",
+                "options": [
+                  {
+                    "label": "A",
+                    "text": "Cultural environment."
+                  },
+                  {
+                    "label": "B",
+                    "text": "Changed academic requirements."
+                  },
+                  {
+                    "label": "C",
+                    "text": "Lack of language skills."
+                  },
+                  {
+                    "label": "D",
+                    "text": "Difference in teaching platforms."
+                  }
+                ],
+                "answer": "C"
+              },
+              {
+                "number": 55,
+                "question": "What did the joint study find about the MOOCs several years ago?",
+                "options": [
+                  {
+                    "label": "A",
+                    "text": "They helped solve learners' financial problems."
+                  },
+                  {
+                    "label": "B",
+                    "text": "They benefited most of the learners."
+                  },
+                  {
+                    "label": "C",
+                    "text": "They changed some learners' career path."
+                  },
+                  {
+                    "label": "D",
+                    "text": "They provided the most needed vocational skills."
+                  }
+                ],
+                "answer": "B"
+              }
+            ]
+          }
+        ]
       },
       "translation": {
         "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
